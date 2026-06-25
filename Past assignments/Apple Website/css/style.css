@@ -14,7 +14,7 @@ img{
 /* Header style */
 .header-wrapper{
     position:fixed;
-    top: 0;
+    /* top: 0; */
     width:100%;
     background-color: black;
     color: white;
